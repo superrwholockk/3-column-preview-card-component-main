@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+body {
+    background-color: hsl(0, 0%, 95%);
+    height: 100vh;
+}
+
+.cards {
+    width: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-radius: 10px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 54px;
+}
+.card1 {
+    background-color: hsl(31, 77%, 52%);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.card2 {
+    background-color: hsl(184, 100%, 22%);
+}
+
+.card3 {
+    background-color: hsl(179, 100%, 13%);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.card-title{
+    font-family: 'Big Shoulders','sans-serif';
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.card-description{
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 15px;
+    font-family: 'Lexend Deca','sans-serif';
+    font-weight: 400;
+    line-height: 25px;
+}
+
+.card-btn{
+    margin-top: 50px;
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 30px;
+    border: none;
+    padding: 16px 37px;
+    width: fit-content;
+}
+
+.card-btn a{
+    font-family:'Lexend Deca','sans-serif';
+    font-weight: 400;
+    text-decoration: none;
+}
+
+#btn1-link{
+    color: hsl(31, 77%, 52%);
+}
+
+#btn2-link{
+    color: hsl(184, 100%, 22%);
+}
+
+#btn3-link{
+    color:  hsl(179, 100%, 13%);
+}
